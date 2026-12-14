@@ -12,7 +12,7 @@ Die englischen Namen sind bestätigt, werden aber voraussichtlich nochmals angep
 | Winterstelle | Winter job | Befristete Stelle im Winter, Hauptfokus der Plattform |
 | Ganzjahresstelle | Year-round job | Stelle ohne saisonale Befristung (FA-001) |
 | Einsatzzeitraum | Employment period (Vorschlag) | Zeitraum (von–bis), in dem die Stelle besetzt ist. Pflichtangabe im Inserat (FA-001) und Filter in der Suche (FA-002) |
-| Branche, Tätigkeit | Sector (Vorschlag) | Bereich einer Stelle, z. B. Landwirtschaft oder Gastronomie. Filter in der Suche, Liste von den Admins verwaltet (FA-002, FA-018). „Branche“ und „Tätigkeit“ sind synonym |
+| Branche, Tätigkeit | Sector (Vorschlag) | Bereich einer Stelle, z. B. Landwirtschaft oder Gastgewerbe. Filter in der Suche, Liste von den Admins verwaltet (FA-002, FA-018). „Branche“ und „Tätigkeit“ sind synonym |
 | Pensum | Workload (Vorschlag) | Arbeitspensum in Prozent, Filter in der Suche (FA-002) |
 | Arbeitsort | Work location (Vorschlag) | PLZ und Ort der Stelle, Pflichtangabe im Inserat (FA-001) |
 | Region | Region (Vorschlag) | Gebiet mit zugeordneten Postleitzahlen, von den Admins verwaltet. Filter in der Suche (FA-002) |

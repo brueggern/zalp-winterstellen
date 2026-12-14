@@ -8,3 +8,4 @@ Die Plattform läuft unter einer eigenen Subdomain, derzeit `winterstellen.zalp.
 ## Offene Fragen
 
 - Bedeutet „getrennt“ auch getrennte Benutzerkonten, oder soll ein zalp.ch-Konto hier verwendbar sein?
+- Längerfristig sollen die Alpstellenbörse von zalp.ch und die Winterstellenbörse zusammenwachsen (Zielsetzung). Was bedeutet das für Konten und Admin-Oberfläche?

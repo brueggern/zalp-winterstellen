@@ -13,7 +13,7 @@ Ein Inserat enthält folgende Angaben:
 |---|---|---|
 | Titel | ja | |
 | Branche bzw. Tätigkeit | ja | Auswahl aus der Liste der Admins (FA-002, FA-018) |
-| Arbeitsort (PLZ, Ort) | ja | Die Region für den Filter wird daraus abgeleitet |
+| Arbeitsort (PLZ, Ort) | ja | Nur in der Schweiz. Die Region für den Filter wird daraus abgeleitet |
 | Einsatzzeitraum bzw. Antrittsdatum | ja | siehe oben |
 | Pensum | ja | in Prozent, auch als Bereich (z. B. 80–100 %) |
 | Beschreibung | ja | Freitext |
@@ -27,6 +27,8 @@ Das Ausschreiben ist für Betriebe gratis. Ein Inserat bleibt 30 Tage online. De
 (ergänzt am 2026-12-10: Verlängern, Laufzeit pro Inserat anpassbar)
 
 (ergänzt am 2026-12-09 nach der Recherche agrarjobs.ch: Einsatzzeitraum, Angaben im Inserat, Kosten und Laufzeit)
+
+(ergänzt am 2026-12-14 nach dem Kickoff: Arbeitsort nur in der Schweiz)
 
 ## Offene Fragen
 

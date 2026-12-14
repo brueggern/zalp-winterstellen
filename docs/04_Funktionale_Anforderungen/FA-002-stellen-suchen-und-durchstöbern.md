@@ -9,7 +9,7 @@ Der Stellensuchende kann nach Einsatzzeitraum filtern. Die Trefferliste zeigt pr
 
 Sichtbar sind ein Suchfeld, die Region und der Einsatzzeitraum. Unter „Weitere Filter“ folgen Branche bzw. Tätigkeit und das Pensum. Hinter jedem Wert steht die Anzahl passender Inserate. Die Anstellungsart ist kein Filter, weil der Einsatzzeitraum sie weitgehend abdeckt.
 
-Die Liste der Branchen bzw. Tätigkeiten ist kurz und wird von den Admins verwaltet (FA-018). Vorerst enthält sie Landwirtschaft, Skigebiet/Bergbahn, Gastronomie und Hotellerie.
+Die Liste der Branchen bzw. Tätigkeiten wird von den Admins verwaltet (FA-018). Weil angestellte ÄlplerInnen aus allen Branchen kommen, deckt sie alle Branchen ab: Landwirtschaft, Gastgewerbe, Baugewerbe, Reinigung, Transport, Schule, Pflege, Büro, Informatik, Marketing, Sicherheit, Mechanik, Gartenbau, Hilfsarbeit und Andere. Die Filterlisten sind in [Figma](https://www.figma.com/design/2cqryLjEFFqszOikw87yvI/Winterstellenb%C3%B6rse?node-id=1-2) im Register „Gestaltung“ aufgeführt.
 
 Auch die Regionen werden von den Admins verwaltet (FA-018). Jeder Region sind Postleitzahlen zugeordnet. So findet die Suche alle Inserate, deren Arbeitsort in der gewählten Region liegt (FA-001).
 
@@ -18,6 +18,8 @@ Auf dem Desktop ist die Suche zweigeteilt: links die Trefferliste, rechts das au
 Auf der Inseratseite sieht der Stellensuchende ähnliche Inserate und kann alle Inserate desselben Betriebs aufrufen. Mit einem Teilen-Button kann er das Inserat weitergeben: Auf Mobilgeräten öffnet sich das Teilen-Menü des Geräts (z. B. WhatsApp), auf dem Desktop wird der Link kopiert.
 
 (ergänzt am 2026-12-09 nach der Recherche agrarjobs.ch: Filter, Trefferliste, Regionen, Ansicht und Inseratseite)
+
+(geändert am 2026-12-14 nach dem Kickoff: Liste der Branchen)
 
 ## Offene Fragen
 
