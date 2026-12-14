@@ -22,5 +22,6 @@ Bei der UX lassen wir uns von anderen Plattformen inspirieren. Erster Benchmark 
 | Admins (Verein zalp) | Administrieren Inserate, Konten und übrige Daten über die Admin-Oberfläche (FA-018) |
 | Product Owner | Entscheidet über die Prioritäten der Anforderungen |
 | Grafiker | Legt Name, Logo und Artwork fest (RB-005) |
+| Begleitgruppe | Kontrolliert den Projektfortschritt, erste Sitzung am 19. März 2027 (RB-004) |
 
 ## Offene Fragen
