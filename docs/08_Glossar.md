@@ -20,10 +20,11 @@ Die englischen Namen sind bestätigt, werden aber voraussichtlich nochmals angep
 | Unterkunft | Accommodation (Vorschlag) | Angabe im Inserat: vorhanden, auf Anfrage oder keine (FA-001) |
 | Antrittsdatum | Start date (Vorschlag) | Beginn der Stelle. Bei Ganzjahresstellen statt des Einsatzzeitraums angegeben (FA-001) |
 | Stellengesuch | Job request | Eine Person schreibt sich selbst aus, mit Fähigkeiten und dem, was sie sucht (FA-003) |
-| Bewerbung | Application | Bewerbung eines Stellensuchenden auf ein Inserat (FA-004) |
-| Nachricht | Message | Nachricht zwischen Betrieb und Interessent, in der Datenbank gespeichert und per E-Mail zugestellt (FA-009) |
+| Bewerbung | Application | Bewerbung eines Stellensuchenden auf ein Inserat, direkt beim Betrieb und ausserhalb der Plattform (FA-004) |
+| Kontaktangaben | Contact details (Vorschlag) | Angaben im Inserat, über die sich Stellensuchende bewerben: Link auf ein Bewerbungsportal, E-Mail, Telefon oder Sonstiges. Nur für verifizierte Konten sichtbar (FA-001, FA-004) |
+| Nachricht | Message | Nachricht zwischen Betrieb und Interessent, in der Datenbank gespeichert und per E-Mail zugestellt (FA-009, verworfen am 2026-12-14) |
 | Konto | Account | Benutzerkonto, nötig zum Verwalten (FA-006) |
-| Verifiziertes Konto | Verified account | Konto mit bestätigter E-Mail-Adresse, nötig zum Bewerben (FA-004, FA-008) |
+| Verifiziertes Konto | Verified account | Konto mit bestätigter E-Mail-Adresse, nötig, um die Kontaktangaben eines Inserats zu sehen (FA-004, FA-008) |
 | Profil | Profile | Persönlicher Bereich eines Kontos, enthält u. a. die Merkliste (FA-013) |
 | Merkliste | Watchlist | Gemerkte Inserate (FA-013) |
 | Suchabo | Search subscription | Gespeicherte Suchfilter mit Benachrichtigung bei neuen Inseraten (FA-014) |

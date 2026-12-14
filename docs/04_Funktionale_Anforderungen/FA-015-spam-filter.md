@@ -1,12 +1,15 @@
-# FA-015: Spam-Filter für Inserate und Bewerbungen
+# FA-015: Spam-Filter für Inserate
 
 - Funktionsbereich: Sicherheit
-- Bezug: QZ-004, FA-001, FA-004, FA-019, FA-020
+- Priorität: Muss
+- Version: v1.0.0
+- Bezug: QZ-004, FA-001, FA-019
 
-Die App muss Inserate und Bewerbungen beim Erstellen mit einem intelligenten Spam-Filter prüfen.
+Die App muss Inserate beim Erstellen mit einem intelligenten Spam-Filter prüfen.
+
+(geändert am 2026-12-14 nach dem Kickoff: keine Bewerbungen mehr über die Plattform, FA-004)
 
 ## Offene Fragen
 
-- Priorität?
 - Was passiert mit verdächtigen Einträgen: blockieren oder zur manuellen Prüfung vorlegen? Wer prüft?
 - Was heisst „intelligent“: Regeln, ein externer Dienst oder KI?

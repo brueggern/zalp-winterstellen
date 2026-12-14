@@ -1,6 +1,8 @@
 # FA-016: Mehrere Logins pro Betrieb
 
 - Funktionsbereich: Konto
+- Priorität: Kann
+- Version: offen
 - Bezug: FA-001, FA-006
 
 Ein Betrieb kann mehrere Logins haben, sodass mehrere Personen seine Inserate verwalten können.
@@ -9,4 +11,3 @@ Ein Betrieb kann mehrere Logins haben, sodass mehrere Personen seine Inserate ve
 
 - Ist das wirklich nötig? (Als „evtl.“ genannt.)
 - Haben alle Logins eines Betriebs dieselben Rechte?
-- Priorität?

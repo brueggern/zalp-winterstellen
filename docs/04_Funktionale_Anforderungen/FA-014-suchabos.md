@@ -1,6 +1,8 @@
 # FA-014: Suchabos
 
 - Funktionsbereich: Suche
+- Priorität: Muss
+- Version: v1.0.0
 - Bezug: FA-002, FA-006, RB-003, [Recherche agrarjobs.ch](../recherche/agrarjobs.md)
 
 Der Stellensuchende kann anhand seiner Suchfilter ein Suchabo erstellen und seine Suchabos verwalten.
@@ -11,4 +13,3 @@ Der Stellensuchende erhält einmal täglich eine E-Mail mit den neuen Inseraten,
 
 ## Offene Fragen
 
-- Priorität?

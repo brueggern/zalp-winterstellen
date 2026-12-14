@@ -6,10 +6,10 @@
 
 Quelle: [diagramme/kontext.puml](diagramme/kontext.puml) (PlantUML)
 
-- **Betriebe / Arbeitgeber** schreiben Stellen aus (FA-001) und kommunizieren mit Interessenten (FA-009).
+- **Betriebe / Arbeitgeber** schreiben Stellen aus (FA-001).
 - **Stellensuchende** suchen Stellen (FA-002), schreiben sich selbst aus (FA-003) und bewerben sich (FA-004).
 - **Admins** des Vereins zalp administrieren Inserate, Konten und übrige Daten über die Admin-Oberfläche (FA-018).
-- **Mailprovider:** Opt-in (FA-008), Nachrichten (FA-009) und Suchabos (FA-014). Nachrichten werden zusätzlich in der Datenbank gespeichert (QZ-005).
+- **Mailprovider:** Opt-in (FA-008) und Suchabos (FA-014).
 - **Externes Bewerbungsportal:** allenfalls Weiterleitung aus einem Inserat (FA-005).
 - **zalp.ch:** vermittelt Sommerstellen, ist eigenständig und nicht Teil dieses Projekts (RB-002).
 
