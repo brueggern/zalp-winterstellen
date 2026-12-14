@@ -26,4 +26,4 @@ Der Quellcode liegt auf GitHub (RB-006). Build und Deployment laufen über GitHu
 ## Offene Fragen
 
 - Werden Stellenportal und Admin-Oberfläche tatsächlich getrennt, und läuft die Admin-Oberfläche unter einer eigenen Adresse?
-- Gibt es eine Verbindung zu zalp.ch (z. B. gemeinsame Konten, Verlinkung), oder ist die Plattform ganz unabhängig?
+- Wie bereiten wir die längerfristige Zusammenführung mit der Alpstellenbörse von zalp.ch vor (Zielsetzung, RB-002)? (geändert am 2026-12-14 nach dem Kickoff)
