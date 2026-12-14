@@ -5,7 +5,7 @@
 
 ## Kontext
 
-Das Repository liegt auf GitHub (RB-006). Die Plattform läuft auf einem gewöhnlichen Webhosting in der Schweiz, derzeit Cyon (RB-003).
+Das Repository liegt auf GitHub (RB-006). Die Plattform läuft auf einem VPS oder Cloud-Server in der Schweiz (RB-003, ADR-002). (geändert am 2026-12-14, vorher gewöhnliches Webhosting bei Cyon)
 
 ## Entscheid
 
@@ -13,11 +13,11 @@ Build und Deployment laufen über GitHub Actions.
 
 ## Alternativen
 
-- Manuelles Hochladen auf das Webhosting: fehleranfällig und nicht nachvollziehbar.
+- Manuelles Hochladen auf den Server: fehleranfällig und nicht nachvollziehbar.
 - Separater CI-Dienst: zusätzliches Werkzeug ohne Vorteil, da GitHub ohnehin gesetzt ist.
 
 ## Konsequenzen
 
 - Build und Deployment sind im Repository versioniert und nachvollziehbar.
-- Die Zugangsdaten zum Webhosting werden als Secrets in GitHub hinterlegt.
-- Offen ist, wie GitHub Actions auf Cyon ausrollt (z. B. per SSH/SFTP); das hängt vom Cyon-Angebot ab (RB-003).
+- Die Zugangsdaten zum Server werden als Secrets in GitHub hinterlegt.
+- GitHub Actions rollt per SSH auf den Server aus (ADR-002).

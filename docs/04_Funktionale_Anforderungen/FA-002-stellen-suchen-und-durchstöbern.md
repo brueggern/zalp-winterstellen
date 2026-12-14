@@ -26,4 +26,4 @@ Auf der Inseratseite sieht der Stellensuchende ähnliche Inserate und kann alle 
 ## Offene Fragen
 
 - Wann gilt ein Inserat als ähnlich (z. B. gleiche Branche, Region oder überlappender Einsatzzeitraum)?
-- Idee (2026-12-10): Eine KI bestimmt, welche Inserate ähnlich sind, z. B. ein Klassifizierungs- bzw. Entscheidungsmodell („System One“). Was technisch machbar ist, ist noch zu prüfen; auf dem Webhosting (RB-003) bräuchte es wohl einen externen Dienst.
+- Idee (2026-12-10): Eine KI bestimmt, welche Inserate ähnlich sind, z. B. ein Klassifizierungs- bzw. Entscheidungsmodell („System One“). Was technisch machbar ist, ist noch zu prüfen; mit dem eigenen Server (RB-003) ist auch ein Dienst auf dem Server denkbar.

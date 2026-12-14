@@ -11,3 +11,5 @@ Wahrscheinlichkeit: mittel. Auswirkung: mittel bis hoch, weil Qualitätsziele be
 Massnahmen: Das genaue Cyon-Angebot klären (RB-003) und die Architektur von Anfang an darauf ausrichten. Für den Mailversand allenfalls einen spezialisierten Dienst prüfen.
 
 Mit einem selbst betreuten VPS statt Webhosting würde das Risiko weitgehend entfallen. Das wird mit dem Verein abgeklärt (ADR-002). (ergänzt am 2026-12-10)
+
+Am Kickoff vom 2026-12-14 ist entschieden worden, dass kein gewöhnliches Webhosting verwendet wird (RB-003, ADR-002). Die Einschränkungen bei Hintergrundjobs und Suche fallen damit weg. Offen bleibt der zuverlässige Mailversand mit einem spezialisierten Mail-Dienst (ADR-002). (ergänzt am 2026-12-14)

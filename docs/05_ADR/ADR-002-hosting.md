@@ -23,18 +23,28 @@ Einen VPS würde der Entwickler selbst betreuen.
 
 ## Entscheid
 
-*Vorschlag, noch mit dem Verein abzuklären:* Infomaniak VPS Lite (CHF 18.00 pro Monat).
+*Vorschlag:* Infomaniak VPS Lite (CHF 18.00 pro Monat). Der Anbieter ist noch nicht festgelegt, siehe „Stand nach dem Kickoff“.
 
 Weil der Entwickler den Server selbst betreut, ist der VPS Lite die beste Wahl. Damit die Nachteile tragbar bleiben, braucht es zwei Dinge:
 
 - Tägliche, automatische Backups ausserhalb des Servers, und das Zurückspielen einmal ausprobiert.
 - Das ganze Server-Setup liegt als Code im Repo (z. B. Provisionierungsskript oder Docker Compose), mit einer kurzen Anleitung. So kann jemand anderes den Server notfalls neu aufsetzen. Damit wird das Klumpenrisiko entschärft, das bei einem Verein am meisten Gewicht hat.
 
+## Stand nach dem Kickoff (2026-12-14)
+
+- Entschieden ist: kein gewöhnliches Webhosting, sondern ein VPS oder Cloud-Server in der Schweiz. Damit ist die Technologie nicht mehr eingeschränkt.
+- Welcher Anbieter und welches Angebot, legt der Entwickler bis Ende 2026 fest. Das Budget von CHF 30 pro Monat ist etwas gelockert.
+- Der Verein ist grundsätzlich einverstanden, dass der Entwickler den Server betreut. Die Übergabe an jemand anderen muss langfristig möglich sein.
+- Die Domain zalp.ch bleibt bei Cyon. Die Subdomain zeigt per DNS-Eintrag bei Cyon auf den Server (RB-002).
+- Längerfristig zieht auch zalp.ch auf den Server um.
+
 ## Alternativen
 
 Preise und Leistungen gemäss Angeboten der Anbieter, Stand 2026-12-10.
 
 ### Cyon Webhosting Triple
+
+Am Kickoff vom 2026-12-14 ausgeschlossen: kein gewöhnliches Webhosting.
 
 CHF 29.90 pro Monat, für anspruchsvolle Web-Applikationen: 1000 GB SSD-Webspace, 150 % Rechenleistung, 3 GB RAM.
 
@@ -98,7 +108,7 @@ Preise aus einer Websuche vom 2026-12-10, nicht beim Anbieter nachgeprüft.
 
 Gilt, falls der Vorschlag (Infomaniak VPS Lite) angenommen wird:
 
-- RB-003 („gewöhnliches Webhosting“) muss angepasst werden, weil ein VPS kein gewöhnliches Webhosting ist.
+- RB-003 („gewöhnliches Webhosting“) muss angepasst werden, weil ein VPS kein gewöhnliches Webhosting ist. (erledigt am 2026-12-14)
 - RISK-001 entfällt weitgehend: Hintergrundjobs, Queue-Worker und ein eigener Suchdienst sind möglich.
 - Backups, Updates und Monitoring müssen eingerichtet und dokumentiert werden.
 - Das Server-Setup kommt als Code ins Repo (RB-006), das Deployment läuft über GitHub Actions per SSH (ADR-001).
@@ -106,6 +116,7 @@ Gilt, falls der Vorschlag (Infomaniak VPS Lite) angenommen wird:
 
 ## Offene Fragen
 
-- Ist der Verein mit dem Infomaniak VPS Lite und der Betreuung durch den Entwickler einverstanden?
-- Soll zalp.ch später ebenfalls auf den VPS umziehen?
+- Welcher VPS oder Cloud-Server wird es? Entscheid bis Ende 2026.
+- Wie aufwendig ist der Umzug von zalp.ch auf den Server?
 - Wo und wie werden die Backups ausserhalb des Servers abgelegt, und was kostet das?
+- Welcher Mail-Dienst? Für zalp.ch wird Brevo verwendet, man ist damit aber nicht wirklich zufrieden. Es muss nachvollziehbar sein, ob eine E-Mail zugestellt und geöffnet wurde, am besten per Webhooks bis in die Admin-Oberfläche (FA-018). Prüfen, ob Cyon etwas bietet.

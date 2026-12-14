@@ -19,7 +19,7 @@ Noch offen.
 
 ## Deployment
 
-Die Plattform läuft unter einer eigenen Subdomain, derzeit `winterstellen.zalp.ch` (RB-002), auf einem gewöhnlichen Webhosting in der Schweiz, derzeit Cyon (RB-003). Vorgeschlagen ist stattdessen ein selbst betreuter VPS bei Infomaniak, das wird mit dem Verein abgeklärt (ADR-002).
+Die Plattform läuft unter einer eigenen Subdomain, derzeit `winterstellen.zalp.ch` (RB-002), auf einem selbst betreuten VPS oder Cloud-Server in der Schweiz (RB-003). Der Anbieter wird bis Ende 2026 festgelegt (ADR-002). Die Domain zalp.ch bleibt bei Cyon, die Subdomain zeigt per DNS-Eintrag auf den Server.
 
 Der Quellcode liegt auf GitHub (RB-006). Build und Deployment laufen über GitHub Actions (ADR-001).
 
