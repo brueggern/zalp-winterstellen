@@ -1,5 +1,6 @@
 # FA-009: Nachrichten zwischen Betrieb und Interessent
 
+- Status: verworfen am 2026-12-14 – Bewerbungen laufen aus Datenschutzgründen nicht über die Plattform (FA-004), damit fallen auch die Nachrichten weg
 - Funktionsbereich: Kommunikation
 - Bezug: QZ-005, FA-004
 
@@ -9,5 +10,4 @@ Betriebe und Interessenten können einander Nachrichten schreiben. Die Nachricht
 
 ## Offene Fragen
 
-- Priorität?
 - Sind Anhänge (z. B. Lebenslauf) möglich?

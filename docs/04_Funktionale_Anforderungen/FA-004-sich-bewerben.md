@@ -1,16 +1,18 @@
 # FA-004: Sich auf eine Stelle bewerben
 
 - Funktionsbereich: Bewerbung
-- Bezug: FA-005, FA-006, FA-008, FA-009, FA-017, RB-001, QZ-004, [Recherche agrarjobs.ch](../recherche/agrarjobs.md)
+- Priorität: Muss
+- Version: Alpha
+- Bezug: FA-001, FA-005, FA-006, FA-008, FA-017, RB-001, QZ-004, [Recherche agrarjobs.ch](../recherche/agrarjobs.md)
 
-Der Stellensuchende kann sich auf ein Inserat bewerben, auf Mobilgeräten wie auf dem Desktop. Dafür braucht er ein verifiziertes Konto (E-Mail bestätigt, FA-008), das nicht gesperrt ist (FA-017).
+Der Stellensuchende kann sich auf ein Inserat bewerben, auf Mobilgeräten wie auf dem Desktop. Er bewirbt sich direkt beim Betrieb, über die Kontaktangaben im Inserat: Link auf ein Bewerbungsportal (FA-005), E-Mail, Telefon oder sonstige Kontaktangaben (FA-001). Bewerbungen laufen aus Datenschutzgründen nicht über die Plattform. Die Plattform speichert keine Bewerbungen.
 
-Im Inserat gibt es einen Button zum Bewerben. Hat der Betrieb keine Weiterleitung hinterlegt, öffnet sich ein kurzes Formular auf der Plattform. Pflichtfelder sind Vorname, Nachname, E-Mail, Telefon und Nachricht, optional sind Wohnort und PDF-Anhänge. Die Angaben sind aus dem Konto vorausgefüllt. Hat der Betrieb eine Weiterleitung hinterlegt, führt der Button auf das externe Portal (FA-005). Einen eigenen Weg „per E-Mail“ gibt es nicht.
-
-Die Bewerbung wird als eigener Eintrag gespeichert. Der Betrieb sieht in seinem Konto pro Inserat die Liste der Bewerbungen. Jede Bewerbung zeigt die Angaben, die Anhänge und die Unterhaltung mit dem Stellensuchenden (FA-009). Anhänge sind nur über die Plattform abrufbar. Der Betrieb erhält per E-Mail nur einen Hinweis auf die neue Bewerbung mit einem Link darauf, ohne Inhalt und ohne Anhänge. Seine E-Mail-Adresse bleibt für den Stellensuchenden verborgen.
+Zum Schutz vor Missbrauch sieht die Kontaktangaben nur, wer registriert ist, ein verifiziertes Konto hat (E-Mail bestätigt, FA-008), das nicht gesperrt ist (FA-017), und im Inserat sein Interesse anmeldet.
 
 (ergänzt am 2026-12-09 nach der Recherche agrarjobs.ch)
 
+(geändert am 2026-12-14 nach dem Kickoff: keine Bewerbung über die Plattform, nur Kontaktangaben für verifizierte Konten; vorher Formular, gespeicherte Bewerbungen und Nachrichten)
+
 ## Offene Fragen
 
-- Priorität?
+- Wie meldet der Stellensuchende sein Interesse an, z. B. mit einem Button „Kontaktangaben anzeigen“? Erfährt der Betrieb davon?

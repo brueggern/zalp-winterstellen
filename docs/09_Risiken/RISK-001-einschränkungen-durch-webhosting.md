@@ -4,10 +4,12 @@ Ein gewöhnliches Webhosting wie Cyon (RB-003) schränkt die technischen Möglic
 
 - **Hintergrundjobs:** Suchabos (FA-014), E-Mail-Versand und Spam-Filter (FA-015) brauchen regelmässig laufende Aufgaben. Auf einem Shared Hosting sind meist nur Cronjobs mit Laufzeitlimits möglich.
 - **Suchperformance:** Eigene Suchdienste lassen sich oft nicht betreiben. Die Suche muss mit der Datenbank des Hostings performant bleiben (QZ-003).
-- **Mailversand:** Mails vom Webhosting landen eher im Spam, was die zuverlässige Kommunikation gefährdet (QZ-005, FA-008, FA-009).
+- **Mailversand:** Mails vom Webhosting landen eher im Spam, was die zuverlässige Kommunikation gefährdet (QZ-005, FA-008, FA-014).
 
 Wahrscheinlichkeit: mittel. Auswirkung: mittel bis hoch, weil Qualitätsziele betroffen sind.
 
 Massnahmen: Das genaue Cyon-Angebot klären (RB-003) und die Architektur von Anfang an darauf ausrichten. Für den Mailversand allenfalls einen spezialisierten Dienst prüfen.
 
 Mit einem selbst betreuten VPS statt Webhosting würde das Risiko weitgehend entfallen. Das wird mit dem Verein abgeklärt (ADR-002). (ergänzt am 2026-12-10)
+
+Am Kickoff vom 2026-12-14 ist entschieden worden, dass kein gewöhnliches Webhosting verwendet wird (RB-003, ADR-002). Die Einschränkungen bei Hintergrundjobs und Suche fallen damit weg. Offen bleibt der zuverlässige Mailversand mit einem spezialisierten Mail-Dienst (ADR-002). (ergänzt am 2026-12-14)

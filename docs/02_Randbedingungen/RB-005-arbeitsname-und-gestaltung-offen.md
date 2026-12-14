@@ -3,7 +3,7 @@
 - Kategorie: Organisatorisch
 - Bezug: 07_Design.md
 
-Name, Logo und Artwork stehen noch aus und werden von einem Grafiker festgelegt. Bis dahin heisst das Projekt überall **zalp-winterstellen** (geändert am 2026-12-11, vorher zalp-saisonnier). Der Name muss sich später einfach ändern lassen, daher wird noch nicht stark darauf eingegangen. Das Look & Feel orientiert sich an zalp.ch.
+Name, Logo und Artwork stehen noch aus und werden von einem Grafiker festgelegt. Bis dahin heisst das Projekt überall **zalp-winterstellen** (geändert am 2026-12-11, vorher zalp-saisonnier). Der Name muss sich später einfach ändern lassen, daher wird noch nicht stark darauf eingegangen. Der Grafiker liefert den definitiven Namen, das Logo und die Farben bis Ende 2026 (RB-004). Dann wird in einem Durchgang nach der Checkliste unten umbenannt, auch die Subdomain (RB-002). (ergänzt am 2026-12-14 nach dem Kickoff) Das Look & Feel orientiert sich an zalp.ch: nüchtern, ähnliche Farben, gleiche Schriften (ergänzt am 2026-12-14 nach dem Kickoff, 07_Design.md).
 
 ## Checkliste Namenswechsel
 
